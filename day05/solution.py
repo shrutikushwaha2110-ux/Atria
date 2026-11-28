@@ -1,4 +1,16 @@
 import pandas as pd
+contract = {
+  "required": ["id", "category", "priority"],
+  "category": ["billing", "technical"],
+  "priority": ["low", "high"],
+}
+
+tickets = [
+        {"id": "T1", "category": "billing", "priority": "high"},
+        {"id": "T2", "category": "spam", "priority": "low"},
+]
+
+pd.DataFrame(tickets)
 
 def is_valid(ticket, contract):
     """Return True if a ticket satisfies the data contract."""
